@@ -18,6 +18,7 @@ kweb has built-in functions to interact with the browser with scripts… build a
 should install everything needed properly
 
 set_overscan (in ~/src — from [here](https://github.com/ukscone/set_overscan.git)) is used to configure the screen to display as much as possible without losing too much space (overscan is what controls the black bars on the screen)
+add the export DISPLAY line to the .profile
 
 created 3 different start scripts for the browsers that I want to test with (bin/*_start)
 created script to be added to cron to check if browser is running (bin/checkbrowser)
