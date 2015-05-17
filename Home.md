@@ -16,6 +16,10 @@ kweb has built-in functions to interact with the browser with scripts… build a
 
 [Dashing](http://shopify.github.io/dashing/) seems like a nice front end for dashboards
 
+other possibilities:
+[atlasboard](http://atlasboard.bitbucket.org)
+[freeboard](https://github.com/Freeboard/freeboard)
+
 
 ## Install script (/install/install.sh):
 should install everything needed properly
