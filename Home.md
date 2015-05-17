@@ -1,6 +1,6 @@
 # Welcome to the raspmon wiki!
 
-## raspmon is a raspbian machine that starts an LXDE desktop manager and spawns a browser that will fetch a URL
+### raspmon is a raspbian machine that starts an LXDE desktop manager and spawns a browser that will fetch a URL
 ### The idea is that the pi itself will be a dumb client that will get all its intelligence from the server side
 
 Just putting stuff here so I don't forget about it!
